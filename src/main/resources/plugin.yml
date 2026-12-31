@@ -1,0 +1,29 @@
+name: SharkSMPv2
+version: 2.0.0
+main: com.sharkware.sharksmpv2.SharkSMPv2
+api-version: '1.21'
+authors: [ Sharkware ]
+description: Main plugin for SharkSMP Server!
+
+commands:
+  back:
+    description: Teleport back to your death location
+  tpa:
+    description: Send teleport request to a player
+  tpahere:
+    description: Request a player to teleport to you
+  tpaccept:
+    description: Accept teleport request
+  tpacancel:
+    description: Cancel your teleport request
+  home:
+    description: Open home GUI
+  claim:
+    description: Claim the chunk you are standing in
+  landtrust:
+    description: Trust a player to your claimed chunk
+  landuntrust:
+    description: Untrust a player from your claimed chunk
+  unclaim:
+    description: Unclaim your chunk
+    
